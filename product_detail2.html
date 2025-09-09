@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Detail</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+     <main><img src="images/logo.jpg" width="90" height="70" alt="Kurbet Leather - Handcrafted premium leather goods logo" class="logo"></main>
+     <nav class="link">
+    <a href="index.html" class="links">Home</a>
+    <a href="products.html">Product</a>
+    <a href="About.html">About</a>
+    <a href="Contact.html">Contact</a>
+    <a href="cart.html">Cart</a>
+    <button id="login-btn">Login</button>
+    </nav>
+    </header>
+    </div> <hr>
+
+<main class="product-detail-container">
+    <div class="product-image">
+        <img src="images/beltprod.jpg" alt="Black genuine leather belt with silver buckle" width="400" height="400">
+    
+    </div>
+        <div class="product-info">
+    <h1>Leather Belt</h1>
+    <p class="price">Price: 2120 birr</p>
+    <div class="rating">
+        <span class="star" data-value="1">&#9734;</span>
+        <span class="star" data-value="2">&#9734;</span>
+        <span class="star" data-value="3">&#9734;</span>
+        <span class="star" data-value="4">&#9734;</span>
+        <span class="star" data-value="5">&#9734;</span>
+    </div>
+    <p id="rating-value">Rating: 0</p>
+
+    <!-- Single form for options and buttons -->
+    <form action="cart.html" method="GET" class="product-form">
+        <div class="product-actions">
+            <div class="option-group">
+                <label for="color">Color:</label>
+                <select id="color" name="color">
+                    <option value="black">Black</option>
+                    <option value="brown">Brown</option>
+                    <option value="tan">Tan</option>
+                </select>
+            </div>
+
+            <div class="option-group">
+                <label for="material">Material:</label>
+                <select id="material" name="material">
+                    <option value="fullgrain">Full Grain</option>
+                    <option value="topgrain">Top Grain</option>
+                </select>
+            </div>
+
+            <div class="option-group">
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" name="quantity" min="1" value="1">
+            </div>
+
+            <div class="action-buttons">
+                <button type="submit" class="buynow">Add to Cart</button><br>
+                <button type="button" class="favorite-btn">&#9825; Favorite</button>
+            </div>
+        </div>
+    </form>
+    <section class="product-details-horizontal">
+    <details open>
+       <summary>Description</summary>
+       <p>Premium quality Leather.</p>
+   </details>
+
+  <details>
+    <summary>Specification</summary>
+    <p>Dimensions, materials, and other details.</p>
+  </details>
+
+  <details>
+    <summary>Reviews</summary>
+    <p>This is the best Leather Product I ever owned.</p>
+  </details>
+</section>
+
+ </div>
+</div>
+
+   
+</main>
+
+
+<footer>
+    <img src="images/logo.jpg" width="90" height="70"alt="Kurbet Leather - Handcrafted premium leather goods logo" class="footer-logo">
+    <div class="footer-links">
+        <div class="footer-section">
+            <h3>About Us</h3>
+            <ol>
+                <li><a href="About.html#our-story">Our Story</a></li>
+                <li><a href="About.html#sustainability">Sustainability & Ethics</a></li>
+                <li><a href="About.html#workshop">Workshop/Team</a></li>
+            </ol>
+        </div>
+        <div class="footer-section">
+            <h3>Help</h3>
+            <ol>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#customer-service">Customer Service</a></li>
+                <li><a href="#guides">How To Guides</a></li>
+                <li><a href="Contact.html#contact">Contact Us</a></li>
+            </ol>
+        </div>
+        <div class="footer-section">
+            <h3>Other</h3>
+            <ol>
+                <li><a href="Other.html#privacy">Privacy Policy</a></li>
+                <li><a href="Other.html#sitemap">Site Map</a></li>
+                <li><a href="Other.html#subscriptions">Subscriptions</a></li>
+            </ol>
+        </div>
+    </div>
+     <p class="copyright">&copy; 2025 Kurbet Leather. All rights reserved.</p>
+</footer>
+<!-- Login/Register Modal -->
+<div id="login-modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+
+    <div id="login-form">
+      <h2>Login</h2>
+      <form>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+      <p>Don't have an account? <a href="#" id="show-register">Register</a></p>
+    </div>
+
+    <div id="register-form" style="display:none;">
+      <h2>Register</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">Register</button>
+      </form>
+      <p>Already have an account? <a href="#" id="show-login">Login</a></p>
+    </div>
+  </div>
+</div>
+<!-- Help Modal -->
+<div id="help-modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 id="help-title">Help</h2>
+    <div id="help-body">
+      <h3>FAQ</h3>
+      <p>Find quick answers to common questions about ordering, shipping, returns, and more.</p>
+
+      <h3>Customer Service</h3>
+      <p>Need assistance? Reach our customer service team at 
+      <a href="mailto:support@kurbetleather.com">support@kurbetleather.com</a> 
+      or call +251-123-456-789.</p>
+
+      <h3>How To Guides</h3>
+      <p>Explore our step-by-step care guides for keeping your leather goods beautiful and lasting for years.</p>
+
+      <h3>Contact Us</h3>
+      <p>For inquiries, visit the <a href="Contact.html#contact">Contact Page</a> 
+      to send us a direct message.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Other Modal -->
+<div id="other-modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 id="other-title">Other Information</h2>
+    <div id="other-body">
+      <h3>Privacy Policy</h3>
+      <p>We respect your privacy. Your personal information is never shared without your consent.</p>
+
+      <h3>Site Map</h3>
+      <p>Explore all pages of our site to quickly find what you’re looking for.</p>
+
+      <h3>Subscriptions</h3>
+      <p>Subscribe to our newsletter for exclusive updates, special offers, 
+      and new product releases.</p>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

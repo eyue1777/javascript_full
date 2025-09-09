@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+     <main>
+        <img src="images/logo.jpg" width="90" height="70" alt="Kurbet Leather - Handcrafted premium leather goods logo" class="logo">
+    </main>
+     <nav class="link">
+    <a href="index.html" class="links">Home</a>
+    <a href="products.html">Product</a>
+    <a href="About.html">About</a>
+    <a href="Contact.html">Contact</a>
+    <a href="cart.html">Cart</a>
+    <button class="btn" onclick="location.href='Login.html'">Login</button>
+
+    </nav>
+    </header>
+    </div> <hr>
+
+<main class="cart-container">
+    <div class="cart-items">
+        
+        <div class="cart-item">
+            <img src="images/j3.jpg" alt="Leather Bag" class="cart-img">
+            <div class="cart-info">
+                <h3>Leather Bag</h3>
+                <p>Price: 2330 birr</p>
+                <p>Color: Tan</p>
+                <label for="qty1">Quantity:</label>
+                <input type="number" class="qty-input" value="1" min="1" data-index="1">
+                <p>Subtotal: 2330 birr</p>
+                <button class="remove-btn">Remove Item</button>
+            </div>
+        </div>
+
+        
+        <div class="cart-item">
+            <img src="images/j4.jpg" alt="Stylish black leather handbag with handles" class="cart-img">
+            <div class="cart-info">
+                <h3>Leather Bag</h3>
+                <p>Price: 2720 birr</p>
+                <p>Color: Brown</p>
+                <label for="qty2">Quantity:</label>
+                <input type="number" class="qty-input" value="1" min="1" data-index="0">
+                <p>Subtotal: 2720 birr</p>
+                <button class="remove-btn">Remove Item</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="order-summary">
+        <h1>Order Summary</h1>
+        <p id="Subtotal">Subtotal: 0 birr</p>
+        <p id="Shipping">Shipping: 200 birr</p>
+        <p id="tax">Tax: 0 birr</p>
+        <p id="total"> Total:0 </p>
+        <button id="checkout-btn" class="checkout-btn" onclick="location.href='checkout.html'">Checkout</button>
+        <p class="secure-note">Secure checkout SSL Encrypted</p>
+    </div>
+</main>
+
+<footer>
+    <img src="images/logo.jpg" width="90" height="70"alt="Kurbet Leather logo - Handcrafted premium leather goods" class="footer-logo">
+    <div class="footer-links">
+        <div class="footer-section">
+            <h3>About Us</h3>
+            <ol>
+                <li><a href="About.html#our-story">Our Story</a></li>
+                <li><a href="About.html#sustainability">Sustainability & Ethics</a></li>
+                <li><a href="About.html#workshop">Workshop/Team</a></li>
+            </ol>
+        </div>
+        <div class="footer-section">
+            <h3>Help</h3>
+            <ol>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#customer-service">Customer Service</a></li>
+                <li><a href="#guides">How To Guides</a></li>
+                <li><a href="Contact.html#contact">Contact Us</a></li>
+            </ol>
+        </div>
+        <div class="footer-section">
+            <h3>Other</h3>
+            <ol>
+                <li><a href="Other.html#privacy">Privacy Policy</a></li>
+                <li><a href="Other.html#sitemap">Site Map</a></li>
+                <li><a href="Other.html#subscriptions">Subscriptions</a></li>
+            </ol>
+        </div>
+    </div>
+    <p class="copyright">&copy; 2025 Kurbet Leather. All rights reserved.</p>
+</footer>
+<!-- Help Modal -->
+<div id="help-modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 id="help-title">Help</h2>
+    <div id="help-body">
+      <h3>FAQ</h3>
+      <p>Find quick answers to common questions about ordering, shipping, returns, and more.</p>
+
+      <h3>Customer Service</h3>
+      <p>Need assistance? Reach our customer service team at 
+      <a href="mailto:support@kurbetleather.com">support@kurbetleather.com</a> 
+      or call +251-123-456-789.</p>
+
+      <h3>How To Guides</h3>
+      <p>Explore our step-by-step care guides for keeping your leather goods beautiful and lasting for years.</p>
+
+      <h3>Contact Us</h3>
+      <p>For inquiries, visit the <a href="Contact.html#contact">Contact Page</a> 
+      to send us a direct message.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Other Modal -->
+<div id="other-modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 id="other-title">Other Information</h2>
+    <div id="other-body">
+      <h3>Privacy Policy</h3>
+      <p>We respect your privacy. Your personal information is never shared without your consent.</p>
+
+      <h3>Site Map</h3>
+      <p>Explore all pages of our site to quickly find what you’re looking for.</p>
+
+      <h3>Subscriptions</h3>
+      <p>Subscribe to our newsletter for exclusive updates, special offers, 
+      and new product releases.</p>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <main>
+        <img src="images/logo.jpg" width="90" height="70"alt="Kurbet Leather - Handcrafted premium leather goods logo" class="logo">
+    </main>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="About.html">About</a>
+        <a href="Contact.html">Contact</a>
+        <a href="cart.html">Cart</a>
+        <button id="login-btn">Login</button>
+    </nav>
+</header>
+<hr>
+
+<main>
+    <section id="home" class="about-hero">
+        <img src="images/our.jpg" alt="Our Passion Your Style">
+        <h1>"Our Passion Your Style"</h1>
+    </section>
+
+    
+    <section id="our-story" class="about-section">
+        <h3>Our Story</h3>
+        <p>Kurbet is a Leather Products Manufacturing in-house company founded in Addis Ababa in August 2017.</p>
+    </section>
+
+    
+    <section id="sustainability" class="about-section">
+        <h3>Sustainability & Ethics</h3>
+        <p>We follow eco-friendly processes to ensure sustainable and ethical production.</p>
+    </section>
+
+    
+    <section id="workshop" class="about-section">
+        <h3>Our Workshop / Team</h3>
+        <p>The Workshop Team is organized in three different groups: Preparation, Assembly & Finishing.</p>
+    </section>
+
+    <hr>
+</main>
+    <footer>
+    <img src="images/logo.jpg" width="90" height="70"alt="Kurbet Leather - Handcrafted premium leather goods logo" class="footer-logo">
+    <div class="footer-links">
+        <div class="footer-section">
+            <h3>About Us</h3>
+            <ol>
+                <li><a href="About.html#our-story">Our Story</a></li>
+                <li><a href="About.html#sustainability">Sustainability & Ethics</a></li>
+                <li><a href="About.html#workshop">Workshop/Team</a></li>
+            </ol>
+        </div>
+        <div class="footer-section">
+            <h3>Help</h3>
+            <ol>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#customer-service">Customer Service</a></li>
+                <li><a href="#guides">How To Guides</a></li>
+                <li><a href="Contact.html#contact">Contact Us</a></li>
+            </ol>
+        </div>
+        <div class="footer-section">
+            <h3>Other</h3>
+            <ol>
+                <li><a href="Other.html#privacy">Privacy Policy</a></li>
+                <li><a href="Other.html#sitemap">Site Map</a></li>
+                <li><a href="Other.html#subscriptions">Subscriptions</a></li>
+            </ol>
+        </div>
+    </div>
+     <p class="copyright">&copy; 2025 Kurbet Leather. All rights reserved.</p>
+</footer>
+<!-- Login/Register Modal -->
+<div id="login-modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+
+    <div id="login-form">
+      <h2>Login</h2>
+      <form>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+      </form>
+      <p>Don't have an account? <a href="#" id="show-register">Register</a></p>
+    </div>
+
+    <div id="register-form" style="display:none;">
+      <h2>Register</h2>
+      <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">Register</button>
+      </form>
+      <p>Already have an account? <a href="#" id="show-login">Login</a></p>
+    </div>
+  </div>
+</div>
+<!-- Help Modal -->
+<div id="help-modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 id="help-title">Help</h2>
+    <div id="help-body">
+      <h3>FAQ</h3>
+      <p>Find quick answers to common questions about ordering, shipping, returns, and more.</p>
+
+      <h3>Customer Service</h3>
+      <p>Need assistance? Reach our customer service team at 
+      <a href="mailto:support@kurbetleather.com">support@kurbetleather.com</a> 
+      or call +251-123-456-789.</p>
+
+      <h3>How To Guides</h3>
+      <p>Explore our step-by-step care guides for keeping your leather goods beautiful and lasting for years.</p>
+
+      <h3>Contact Us</h3>
+      <p>For inquiries, visit the <a href="Contact.html#contact">Contact Page</a> 
+      to send us a direct message.</p>
+    </div>
+  </div>
+</div>
+
+<!-- Other Modal -->
+<div id="other-modal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h2 id="other-title">Other Information</h2>
+    <div id="other-body">
+      <h3>Privacy Policy</h3>
+      <p>We respect your privacy. Your personal information is never shared without your consent.</p>
+
+      <h3>Site Map</h3>
+      <p>Explore all pages of our site to quickly find what you’re looking for.</p>
+
+      <h3>Subscriptions</h3>
+      <p>Subscribe to our newsletter for exclusive updates, special offers, 
+      and new product releases.</p>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
